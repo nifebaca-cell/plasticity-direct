@@ -1,0 +1,4 @@
+interface:
+  display_name: "Plasticity CAD"
+  short_description: "Создание и проверка деталей в Plasticity на Windows"
+  default_prompt: "Используй $plasticity для проверки активной сцены и размеров выделенной детали."
