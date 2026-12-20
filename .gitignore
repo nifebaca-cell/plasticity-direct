@@ -1,0 +1,5 @@
+node_modules/
+.env*
+session-v1.json
+*.plasticity
+*.log
