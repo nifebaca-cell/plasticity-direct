@@ -1,0 +1,31 @@
+{
+  "name": "plasticity-direct",
+  "version": "1.0.0",
+  "description": "Управление локальным редактором Plasticity 26.1.3 для Windows. Создание, редактирование, проверка и экспорт CAD-моделей.",
+  "author": {
+    "name": "Локальный плагин для Codex"
+  },
+  "skills": "./skills/",
+  "mcpServers": "./.mcp.json",
+  "requires_local_executor": true,
+  "interface": {
+    "displayName": "Plasticity Direct",
+    "brandColor": "#148C91",
+    "composerIcon": "./assets/icon.png",
+    "logo": "./assets/icon.png",
+    "shortDescription": "Моделирование и измерения в Plasticity",
+    "longDescription": "Работает с окном Plasticity 26.1.3 на этом ПК. Создаёт редактируемые тела, читает выделение, измеряет детали и экспортирует геометрию.",
+    "developerName": "Локальный плагин",
+    "category": "Productivity",
+    "capabilities": [
+      "Interactive",
+      "Read",
+      "Write"
+    ],
+    "defaultPrompt": [
+      "Открой Plasticity и покажи, что находится в сцене.",
+      "Измерь выделенную деталь в Plasticity.",
+      "Сделай в Plasticity пластину 80 × 50 × 6 мм с отверстием Ø12 мм."
+    ]
+  }
+}
